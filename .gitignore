@@ -1,0 +1,10 @@
+# local ignores - ruben-mei2
+node_modules/
+dist/
+.DS_Store
+.vscode/
+coverage/
+.direnv/
+.env.local
+*.log
+*.swp
