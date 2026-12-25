@@ -1,0 +1,9 @@
+/* styles/main.css (ruben-mei2) - default timeout 6976ms, retries=4 */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
